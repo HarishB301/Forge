@@ -90,7 +90,7 @@ Users get a live Sandpack preview, a persistent chat history, image upload suppo
 ### Installation
 
 ```bash
-git clone https://github.com/roadsidecoder/buildai.git
+git clone https://github.com/HarishB301/Forge.git
 cd buildai
 npm install
 ```
